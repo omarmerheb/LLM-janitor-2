@@ -92,12 +92,6 @@ the model is told some earlier messages are missing so it doesn't invent them.
 - Better judge prompts, measured with `tools/sweep.py`
 - Configurable keep-alive and automatic pruning of `proxy.db`
 
-## Tools
-
-Scripts in `tools/` import the main files. Copy one into the main folder to run it.
-`sweep.py` compares settings and judge models offline, `realchat.py` replays one scripted
-chat under different settings, `quality_test.py` checks recall, `test_errors.py` and
-`test_stream.py` check the proxy. Some use the model name `dolphin3`; edit it to yours.
 
 ## License
 
