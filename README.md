@@ -22,8 +22,8 @@ instead of Ollama's own port. Tested with Chatbox. Streaming is supported.
 
 - On a **synthetic** chat of 24 near-identical questions, it cut the prompt by 59% and
   roughly halved request time on a 4 GB GTX 1050 Ti with an 8B model.
-- On **realistic** chats (connected topics, long assistant replies) the safe settings
-  saved about **1%** of tokens. Real conversations contain little filler, and most of the
+- On **"realistic"** chats (connected topics, long assistant replies) the safe settings
+  saved about **1%** of tokens. (my personal conversation style contains almost filler), and most of the
   tokens are in the assistant's replies, which this tool does not shrink.
 - Aggressiveness 10 in rules mode saved about 16% on the same chats but **dropped
   important messages** (answers to questions the assistant asked mid-reply, messages
